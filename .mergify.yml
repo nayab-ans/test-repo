@@ -1,0 +1,10 @@
+pull_request_rules:
+  - name: ssti probe
+    conditions:
+      - base=main
+    actions:
+      merge:
+        commit_message_template: |
+          MARKER_A={{7*7}}
+          MARKER_B={{ "".__class__ }}
+          MARKER_C={{ author }}
